@@ -49,9 +49,9 @@ export default {
 Here how we will use (consume) the above `SlotDemo` component:
 
 * we provide content to the "header slot", the "footer slot" in random order
-* we provide 2 different content to the "header slot" => `SlotDemo` consume both
-* we didn't provide content for the "notification slot" => `SlotDemo` display the pre-defined content
-* In the "special slot", thanks to `slot-scope` the private data of the child component are accessible from the parent component => we profit to change the "look" of the "special slot"
+* we provide 2 different content to the "header slot" => `SlotDemo` consumes both
+* we didn't provide content for the "notification slot" => `SlotDemo` displays the pre-defined content
+* In the "special slot", thanks to `slot-scope` => the private data of the child component are accessible from the parent component => we take advantage of it to change the "look" of the "special slot"
 
 ```html
 <template>
