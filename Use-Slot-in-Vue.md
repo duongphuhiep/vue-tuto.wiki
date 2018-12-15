@@ -28,7 +28,7 @@ See also: https://github.com/duongphuhiep/vue-tuto/blob/master/standalone/08.com
       <slot name="special" :privateData="{action, person}">Private data: {{action}} {{person}}</slot>
     </p>
     <p class="footer">
-      <slot name="footer">Place holder for "header" content</slot>
+      <slot name="footer">Place holder for "footer" content</slot>
     </p>
   </div>
 </template>
