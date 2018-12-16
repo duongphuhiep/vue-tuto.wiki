@@ -1,6 +1,4 @@
-[DevExtreme](https://js.devexpress.com/)
-
-It is free when
+[DevExtreme](https://js.devexpress.com/) is free when
 * your application is non-commercial,
 * and you use only the front-end components. Eg:
   * [DevExtreme](https://github.com/DevExpress/DevExtreme)
