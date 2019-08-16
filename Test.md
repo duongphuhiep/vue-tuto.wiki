@@ -18,9 +18,9 @@ The Frontend development should stay independent from the Backend development in
 
 # Extract computation logic to outside plain javascript module
 
-Find a way to extract complex application to plain Javascript files / functions so that you can execute these logics from command line (so without running the application).
+Find a way to extract complex logic computation to plain Javascript files / functions so that you can execute these logics from command line (without running the application).
 
-Your logic will be independent from vuejs, network...
+You should be able to extract All the "computational codes" (logic which don't need for I/O or user interraction) to plain javascript function, and then you can test them independently from the application (and ofcourse you can  also re-use them in other applications, because they are just plain javascript function)
 
 # Classical way: Use a test library
 
