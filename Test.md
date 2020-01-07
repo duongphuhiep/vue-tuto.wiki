@@ -22,7 +22,7 @@ Find a way to extract complex logic computation to plain Javascript files / func
 
 You should be able to extract All the "computational codes" (logic which don't need for I/O or user interraction) to plain javascript function, and then you can test them independently from the application (and ofcourse you can  also re-use them in other applications, because they are just plain javascript function)
 
-**UPDATE** By coincident (or because we've got the same philosophy to do things), VUE 3 has fully approved this practices by introducing the new [composition API](https://www.youtube.com/watch?v=6HUjDKVn0e0) which encourage developer to extract all the logic in components (data, methods, computed...) to plain javascript files..
+**UPDATE** By coincident (or because we've got the same philosophy to do things), VUE 3 has fully approved this practices by introducing the new [composition API](https://youtu.be/6HUjDKVn0e0?t=380) which encourage developer to extract all the logic in components (data, methods, computed...) to plain javascript files..
 
 # Classical way: Use a test library
 
